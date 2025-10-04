@@ -114,7 +114,7 @@ export default function renderScreen1() {
 async function callAPI(endpoint) {
   try {
     const resultsElement = document.getElementById("results");
-    resultsElement.textContent = "⏳ Cargando...";
+    resultsElement.textContent = " Cargando...";
 
     const res = await fetch(endpoint);
     const data = await res.json();
